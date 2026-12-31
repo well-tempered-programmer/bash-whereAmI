@@ -16,7 +16,7 @@ foo1
 # output: call stack:  0 foo1()                         line    2 main
 # output:              1 foo2()                         line    4 main               
 
-ascii_to_string 65 66 67 68 10            # Outptut: ABCD
+ascii_to_string 65 66 67 68 10            # Outptut: ABCD\n
 declare -a y
 string_to_ascii "Hello" y; echo "${y[@]}" # Output:  72 101 108 108 111
 ```
