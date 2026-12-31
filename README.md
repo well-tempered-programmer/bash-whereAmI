@@ -1,5 +1,5 @@
 # bash-whereAmI
-Debugging utilities for bash.  whereAmI() has many options; see source file for details.
+Debugging utilities for bash.  `whereAmI()` has many options; see source file for details.
 
 functions:  `whereAmI()  print_full_call_stack()  ascii_to_string()  string_to_ascii()`
 ```
