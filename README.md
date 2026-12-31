@@ -5,7 +5,6 @@ Debugging utilities for bash.
 ### Usage Example
 ```
 source ./whereAmI.sh  # Import function definitions.
-
 function foo1 { foo2; }
 function foo2                      {
   whereAmI print "Inside foo2()."
@@ -13,11 +12,11 @@ function foo2                      {
 foo1
 ```
 output:
-foo1
+```foo1
  ( 1) foo2() line 3 of main Inside foo2().
 call stack:  0 foo1()                         line    2 main
              1 foo2()                         line    4 main               
-
+```
 ## ascii.sh
 ### ascii_to_string
 source ./ascii.sh
