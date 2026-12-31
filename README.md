@@ -5,6 +5,8 @@ functions:  `whereAmI()  print_full_call_stack()  ascii_to_string()  string_to_a
 ```
 # Usage Examples
 source ./whereAmI.sh  # Import function definitions.
+source ./ascii.sh
+
 function foo1 { foo2; }
 function foo2                      {
   whereAmI print "Inside foo2()."
@@ -14,7 +16,6 @@ foo1
 # output: call stack:  0 foo1()                         line    2 main
 # output:              1 foo2()                         line    4 main               
 
-source ./ascii.sh
 ascii_to_string 65 66 67 68 10            # Outptut: ABCD
 declare -a y
 string_to_ascii "Hello" y; echo "${y[@]}" # Output:  72 101 108 108 111
