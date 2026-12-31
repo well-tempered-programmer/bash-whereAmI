@@ -8,9 +8,9 @@ function foo2                      {
   whereAmI print "Inside foo2()."
   print_full_call_stack;           }
 foo1
-# ( 1) foo2() line 3 of main Inside foo2().
-#call stack:  0 foo1()                         line    2 main
-#             1 foo2()                         line    4 main               
+# output: ( 1) foo2() line 3 of main Inside foo2().
+# output: call stack:  0 foo1()                         line    2 main
+# output:              1 foo2()                         line    4 main               
 
 source ./ascii.sh
 ascii_to_string 65 66 67 68 10            # Outptut: ABCD
